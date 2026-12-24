@@ -1,5 +1,5 @@
 # ftcrobot-jett-biobuzz
-# Jett 🤖
+# Jett 💨💨💨
 
 CAD repository and assembly documentation for **Jett**, a custom FIRST Tech Challenge (FTC) robot featuring a mecanum drivetrain, custom aluminum sideplates, and a goBILDA-based turret mechanism.
 
