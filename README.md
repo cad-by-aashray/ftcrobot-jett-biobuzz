@@ -1,31 +1,27 @@
 # ftcrobot-jett-biobuzz
 # Jett 💨💨💨
 
-CAD repository and assembly documentation for **Jett**, a custom FIRST Tech Challenge (FTC) robot featuring a mecanum drivetrain, custom aluminum sideplates, and a goBILDA-based turret mechanism.
-
+This is a CAD Repository for 2026-2027 Biobuzz Robot "Jett"
+From FTC Team 24620 **Deep Charge**
 
 
 ---
 
-## 🔗 Interactive 3D Model
-View, inspect, and export parts directly from the live Onshape assembly:
-* **[Open Jett in Onshape](https://onshape.com)**
+## Onshape Link
+It's fully open sourced so you can access the link here.
+**[Click here to access Jett in Onshape](https://cad.onshape.com/documents/b200e55b7381d7a90e4a2da1/w/9490b3cc50d9d46961401ae7/e/6a7d65e9b0776cacce00c1b4)**
 
 ---
-
-## 🛠️ Key Subsystems & Hardware
-* **Drivetrain:** Mecanum wheel drivebase for omnidirectional movement.
-* **Chassis Structure:** Custom-machined aluminum sideplates paired with structural channel framing.
-* **Turret:** goBILDA-driven rotating turret assembly for multi-angle game piece handling.
-* **Intake & Transfer:** Multi-stage compliant wheel and belt-driven roller system for rapid game element indexing and launch.
-* **Electronics:** Dual-hub setup utilizing REV Robotics Control Hub and Expansion Hub.
-
+Robot Consists Of:
+* Transfer with Rails
+* Counter Roller in transfer to reduce spin going into the turret
+* Intake consisting of vector and gecko wheels
+* Intake Biasing with asymetrical wedges
+* Gobilda Turret and undershooter
 ---
 
 ## 📂 CAD Files
-All CAD exports in this repository are provided in **STEP (`.step` / `.stp`)** format for universal compatibility across Onshape, SolidWorks, Fusion 360, and Inventor:
-* **Full Assembly:** Complete robot assembly with subsystems.
-* **Subassemblies & Custom Parts:** Individual STEP files for the turret, drivetrain, intake/transfer rollers, and custom aluminum sideplates.
+There is one .step file with the entire robot.
 
 ---
 
